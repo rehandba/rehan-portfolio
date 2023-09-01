@@ -1,0 +1,3 @@
+FROM varnish:6
+
+COPY varnish_default.vcl /etc/varnish/default.vcl
